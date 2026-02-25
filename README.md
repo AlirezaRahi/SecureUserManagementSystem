@@ -6,6 +6,20 @@ A comprehensive Rust implementation of a secure user management system demonstra
 
 This project serves as a practical implementation of cryptographic concepts in Rust, featuring a complete user management system with secure key generation, nonce management, and persistent storage. It demonstrates production-ready patterns for handling cryptographic operations in real-world applications.
 
+## Preprint Information
+
+This project is based on the research preprint:
+
+- **Submitted to TechRxiv**: 18 Feb 2026
+- **Published in TechRxiv**: 25 Feb 2026
+
+**Cite as**:  
+Alireza Rahi. "Design and Implementation of a Secure User Management System in Rust Using Cryptographic Best Practices." *TechRxiv*. February 25, 2026.
+
+**DOI**: [10.36227/techrxiv.177204601.18250730/v1](https://doi.org/10.36227/techrxiv.177204601.18250730/v1) (Registration in progress)
+
+> **Note**: e-Prints posted on TechRxiv are preliminary reports that are not peer reviewed. They should not be regarded as conclusive, guide clinical practice/health-related behavior, or be reported in the media as established information.
+
 ## Features
 
 ### Cryptographic Operations
@@ -227,15 +241,18 @@ GitHub: https://github.com/AlirezaRahi
 
 ## Citation
 
-If you use this project in your research or work, please cite:
+If you use this project in your research or work, please cite the accompanying article:
 
 ```bibtex
-@software{rahi_secure_user_management_2025,
+@article{rahi_secure_user_management_2026,
   author = {Rahi, Alireza},
-  title = {Secure User Management System: A Rust Implementation of Cryptographic Best Practices},
-  year = {2025},
-  publisher = {GitHub},
-  url = {https://github.com/AlirezaRahi/SecureUserManagementSystem}
+  title = {Design and Implementation of a Secure User Management System in Rust Using Cryptographic Best Practices},
+  journal = {TechRxiv},
+  year = {2026},
+  month = {February},
+  day = {25},
+  doi = {10.36227/techrxiv.177204601.18250730/v1},
+  url = {https://www.techrxiv.org/users/967209/articles/1389926-design-and-implementation-of-a-secure-user-management-system-in-rust-using-cryptographic-best-practices}
 }
 ```
 
